@@ -1,1 +1,1 @@
-Welcome to the Web_ROK-Situation-Reporting-System_ROK-SRS wiki!
+[Notion Page](https://nine-collision-c7a.notion.site/410af58dc0bc4b17a02cc2e43d9ff1f1?v=a41313102ace42b591bb715d86ca5f56)
