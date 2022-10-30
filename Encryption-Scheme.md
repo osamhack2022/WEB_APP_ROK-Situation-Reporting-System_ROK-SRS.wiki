@@ -22,7 +22,13 @@
 <td>HMAC</td>
 <td>키와 메시지를 사용하여 HMAC는 수신자가 메시지의 무결성을 보장할 수 있는 해시를 리턴합니다.</td>
 </tr>
-</table
+</table>
+
+### 암호화 알고리즘 Flowchart
+
+![](https://i.ibb.co/BqNqJjt/smallersymmetric.png)
+
+
 
 * 암호화 키값, HMAC 키값 Key-Store에 저장
 
