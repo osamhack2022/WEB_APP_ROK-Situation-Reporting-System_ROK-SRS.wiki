@@ -26,7 +26,7 @@
 
 ### 암호화 알고리즘 Flowchart
 
-![](https://i.ibb.co/BqNqJjt/smallersymmetric.png)
+![](https://i.ibb.co/L65dBSG/symmetric-1.png)
 
 
 
