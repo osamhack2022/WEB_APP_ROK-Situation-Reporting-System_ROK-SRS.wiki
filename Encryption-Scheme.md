@@ -6,7 +6,7 @@
  
 ### 목적 (Purpose)
 * 데이터베이스 객체를 암호화하는 데 사용, 기밀성을 보장 (Confidentiality)
-* 데이터베이스에서 객체를 불러올때 정보의 진실성을 보장 (Integrity)
+* 데이터베이스에서 객체를 불러올때 정보의 무결성을 보장 (Integrity)
 
 ### 암호화 알고리즘 (Encryption Algorithms)
 <table>
@@ -16,27 +16,46 @@
 </tr>
 <tr>
 <td>AES-CBC</td>
-<td> Random한 초기화 벡터(IV)와 비밀 키를 받습니다. <br> 키값과 IV를 시작으로 128비트 블록단위로 문서를 암호화합니다.<br>문서를 암호화하여 기밀성을 보장합니다.</td>
+<td> Random한 초기화 벡터(IV)와 비밀 키를 받습니다. <br> 키값과 IV를 시작으로 128비트 블록 단위로 문서를 암호화합니다.<br>문서를 암호화하여 기밀성을 보장합니다.</td>
 </tr>
 <tr>
 <td>HMAC</td>
-<td>키와 암호문을 이용하여 HMAC는 수신자의 메시지 해시를 리턴합니다.<br>해시값을 재확인하여 무결성을 보장합니다.</td>
+<td>키와 암호문을 이용하여 HMAC은 수신자의 메시지 해시를 리턴합니다.<br>해시값을 재확인하여 무결성을 보장합니다.</td>
 </tr>
 </table>
 
-### 암호화 알고리즘 (Flowchart)
+### 암호화 알고리즘 순서도 (Encryption Scheme Flowchart)
 
 ![](https://i.ibb.co/L65dBSG/symmetric-1.png)
 
-
-
-* 암호화 키값, HMAC 키값 Key-Store에 저장
-
-
-
-
 # 비대칭 암호화 (Asymmetric Encryption)
+### 개요 (Introduction)
+* 비대칭 암호화라는 이름은 공개키와 비공개키를 사용하여 데이터를 암호화하고 해독해야 하는 데서 유래합니다. <br>
+* 당사자끼리 정보를 보내야 하는 경우, 대칭 암호화를 하기 전 키값을 교환하기 위해 쓰입니다. <br>
+* 공개키 (Public Key)는 모두가 볼 수 있는 곳, 비공개키 (Private Key)는 개인 유저의 KeyVault에 저장합니다. <br>
+### 목적 (Purpose)
+* 키값을 보내기전 암호화하는 데 사용, 키값의 기밀성을 보장 (Confidentiality)
+* 키값 수령 후 키값의 무결성을 보장 (Integrity)
+### 암호화 알고리즘 (Encryption Algorithms)
+<table>
+<tr>
+<td>알고리즘 이름</td>
+<td>기능</td>
+</tr>
+<tr>
+<td>RSA</td>
+<td> 상대방의 공개 키값 (Public Key)로 암호화합니다. <br> 개인 키값 (Private Key)로 암호문을 해독할 수 있습니다.<br>키값을 암호화하여 기밀성을 보장합니다.</td>
+</tr>
+<tr>
+<td>Digital Signature</td>
+<td>개인 키값 (Private Key)로 Signature를 만들어 냅니다. <br> 상대방의 공개 키값 (Public Key)로 Signature을 확인하실 수 있습니다.<br>Digital Signature를 확인하여 무결성을 보장합니다.</td>
+</tr>
+</table>
 
+### 암호화 알고리즘 순서도 (Encryption Scheme Flowchart)
+
+![](https://i.ibb.co/GV4bRtg/keyspec-2.png)
+![](https://i.ibb.co/84QqRHh/Asymmetric-1.png)
 
 
 # 국군 야전 상황보고체계의 End-to-End Encryption 체계
